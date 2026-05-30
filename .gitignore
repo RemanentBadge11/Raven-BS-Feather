@@ -1,0 +1,73 @@
+# Gradle
+
+.gradle/
+build/
+out/
+
+# IDEs
+
+.idea/
+.vscode/
+*.iml
+
+# Eclipse
+
+.settings/
+.project
+.classpath
+bin/
+
+# VS Code
+
+.vscode/*
+
+# Runtime files
+
+run/
+logs/
+crash-reports/
+
+# Java
+
+*.class
+*.log
+hs_err_pid*
+replay_pid*
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated files
+
+*.jar
+*.zip
+
+# Local configuration
+
+config/
+options.txt
+
+# Minecraft caches
+
+assets/
+libraries/
+
+# Temporary files
+
+tmp/
+temp/
+*.tmp
+
+# Kotlin
+
+.kotlin/
+
+# Secrets
+
+.env
+.env.*
+secrets.properties
+local.properties
